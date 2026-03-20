@@ -1,0 +1,16 @@
+| Component    | Thickness (m) | Density (kN/m³) | Load (kN/m²) |
+| ------------ | ------------- | --------------- | ------------ |
+| Slab         | 0.15          | 25              | 3.75         |
+| Floor Finish | -             | -               | 1.0          |
+| Total        |               |                 | 4.75         |
+
+
+| Area Type  | Load (kN/m²) |
+| ---------- | ------------ |
+| Industrial | 5.0          |
+
+
+| Country | Zone Factor | Importance | Load (kN) |
+| ------- | ----------- | ---------- | --------- |
+| India   | 0.16        | 1.0        | 16        |
+| Japan   | 0.30        | 1.0        | 30        |

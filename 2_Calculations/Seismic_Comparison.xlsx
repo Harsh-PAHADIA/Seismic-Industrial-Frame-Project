@@ -1,0 +1,9 @@
+| Parameter                 | India 🇮🇳 | Japan 🇯🇵 |
+| ------------------------- | ---------- | ---------- |
+| Seismic Zone Factor       | 0.16       | 0.30       |
+| Importance Factor         | 1.0        | 1.0        |
+| Seismic Load (kN)         | 16         | 30         |
+| Structural Demand         | Moderate   | High       |
+| Beam Size (mm)            | 300        | 400        |
+| Column Size (mm)          | 400        | 500        |
+| Design Safety Requirement | Standard   | Strict     |
